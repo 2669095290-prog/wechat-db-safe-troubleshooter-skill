@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.db
+*.db-wal
+*.db-shm
+*.material
+wechat_keys.json
+decrypted/
+snapshot/
+dist/

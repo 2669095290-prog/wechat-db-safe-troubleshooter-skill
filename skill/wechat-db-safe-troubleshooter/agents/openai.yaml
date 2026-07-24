@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat DB Safe Troubleshooter"
+  short_description: "Safe macOS WeChat DB setup and troubleshooting"
+  default_prompt: "Use $wechat-db-safe-troubleshooter to safely diagnose my macOS WeChat database workflow without exposing keys or modifying original data."
